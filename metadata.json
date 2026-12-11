@@ -1,0 +1,6 @@
+{
+  "name": "ETHIPAY",
+  "description": "Universal Ethiopian payment assistant demo with simulated transfers, local account tracking, SMS import parser, QR generator, payment reminders, and bilingual EN/AM support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

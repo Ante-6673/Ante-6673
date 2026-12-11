@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ETHIPAY</string>
+    <string name="tagline">Your Universal Payment Assistant</string>
+    <string name="demo_badge">DEMO</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_pay">Pay</string>
+    <string name="nav_schedules">Schedules</string>
+    <string name="nav_history">History</string>
+    <string name="simulated_payments_total">Simulated Payments Total</string>
+    <string name="tracked_accounts_total">Tracked Accounts Balance</string>
+    <string name="transactions_count_label">Transactions</string>
+    <string name="active_schedules_label">Active Schedules</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="make_payment">Make Payment</string>
+    <string name="qr_pay">QR Pay</string>
+    <string name="import_sms">Import SMS</string>
+    <string name="accounts">Accounts</string>
+    <string name="supported_providers">Payment Providers</string>
+    <string name="demo_provider_disclaimer">Provider names are for demonstration. No bank API is connected.</string>
+    <string name="settings">Settings</string>
+</resources>

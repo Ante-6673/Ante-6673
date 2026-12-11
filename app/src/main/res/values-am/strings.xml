@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ETHIPAY</string>
+    <string name="tagline">የእርስዎ ሁለገብ የክፍያ ረዳት</string>
+    <string name="demo_badge">ማሳያ</string>
+    <string name="nav_home">መነሻ</string>
+    <string name="nav_pay">ክፈል</string>
+    <string name="nav_schedules">ቀጠሮዎች</string>
+    <string name="nav_history">ታሪክ</string>
+    <string name="simulated_payments_total">ጠቅላላ የማሳያ ክፍያዎች</string>
+    <string name="tracked_accounts_total">የተመዘገቡ ሂሳቦች ድምር</string>
+    <string name="transactions_count_label">ግብይቶች</string>
+    <string name="active_schedules_label">ንቁ ቀጠሮዎች</string>
+    <string name="quick_actions">ፈጣን እርምጃዎች</string>
+    <string name="make_payment">ክፍያ ፈጽም</string>
+    <string name="qr_pay">QR ክፍያ</string>
+    <string name="import_sms">SMS አስገባ</string>
+    <string name="accounts">ሂሳቦች</string>
+    <string name="supported_providers">የክፍያ አቅራቢዎች</string>
+    <string name="demo_provider_disclaimer">የአቅራቢ ስሞች ለማሳያ ብቻ ናቸው። ከባንክ ጋር የተገናኘ የለም።</string>
+    <string name="settings">ቅንብሮች</string>
+</resources>
